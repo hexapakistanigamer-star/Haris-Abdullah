@@ -1,0 +1,6 @@
+{
+  "name": "Haris Munazra AI",
+  "description": "An objective Islamic scholarly debate and Munazra AI assistant focused on defending the Khulfa-e-Rashedeen using primary historical sources and academic rigor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
